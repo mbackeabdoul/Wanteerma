@@ -1,8 +1,30 @@
-# React + Vite
+# Wanteerma — Boutique mode & tendances
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Site vitrine et boutique e-commerce de mode développé avec **React**, **Vite** et **Tailwind CSS**, déployé sur Vercel.
 
-Currently, two official plugins are available:
+- **Démo en ligne** : [wanteerma.vercel.app](https://wanteerma.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Sections & composants
+
+- Navigation et en-tête (`Navbar.jsx`, `Header.jsx`)
+- Mise en avant des avantages (`Advantages.jsx`)
+- Collections, soldes et dernières tendances (`Collections.jsx`, `Soldes.jsx`, `Tendances.jsx`)
+- Pied de page et inscription newsletter (`FooterNewsletter.jsx`)
+
+## Stack technique
+
+- **Front-end** : React, Vite, React Router, Tailwind CSS, Lucide React, Axios
+- **Déploiement** : Vercel
+
+## Installation locale
+
+```bash
+git clone https://github.com/mbackeabdoul/Wanteerma.git
+cd Wanteerma
+npm install
+npm run dev
+```
+
+## Auteur
+
+**Abdoul Khoudoss Mbacké** — [Portfolio](https://abdoulkhoudoss.netlify.app) · [LinkedIn](https://www.linkedin.com/in/abdou-khoudoss-mbacke-bb7746185/)
